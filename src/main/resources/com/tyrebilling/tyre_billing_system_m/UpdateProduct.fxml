@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700" prefWidth="1360" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.tyrebilling.tyre_billing_system_m.UpdateProductController">
+    <children>
+
+        <Button fx:id="Back" layoutX="10" layoutY="10" onAction="#switchToHelloNew" prefHeight="45.0" prefWidth="183.0" text="Home" AnchorPane.leftAnchor="30" AnchorPane.topAnchor="30">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <effect>
+                <DropShadow />
+            </effect>
+        </Button>
+
+        <Button fx:id="buyerDetailsButton" alignment="CENTER" depthTest="ENABLE" layoutX="31.0" layoutY="132.0" onAction="#switchToBuyerDetails" prefHeight="45.0" prefWidth="183.0" text="Buyer Details" textFill="#453838" AnchorPane.leftAnchor="30" AnchorPane.topAnchor="80">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+        </Button>
+
+        <Button fx:id="ProductDetailsButton" layoutX="34.0" layoutY="446.0" onAction="#switchToProductDetails" prefHeight="45.0" prefWidth="183.0" text="Inventory" AnchorPane.leftAnchor="30" AnchorPane.topAnchor="130">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <Button fx:id="BillingButton" layoutX="34.0" layoutY="446.0" onAction="#switchToBilling" prefHeight="45.0" prefWidth="183.0" text="Billing Products" AnchorPane.leftAnchor="30" AnchorPane.topAnchor="180">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <Text layoutX="305.0" layoutY="118.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Description of Product" wrappingWidth="157.13671875">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </Text>
+        <TextField fx:id="descTextField" layoutX="463.0" layoutY="99.0" prefHeight="25.0" prefWidth="400" promptText="Enter Description of Product">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+
+        <Button fx:id="submitButton" layoutX="462.0" layoutY="429.0" onAction="#submitProduct" text="Submit">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <Text layoutX="305.0" layoutY="230.0" strokeType="OUTSIDE" strokeWidth="0.0" text="HSN / SAC Number" wrappingWidth="157.13671875">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </Text>
+        <TextField fx:id="HSNTextField" layoutX="462.0" layoutY="211.0" prefHeight="25.0" prefWidth="282.0" promptText="Enter HSN / SAC Number">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <Text layoutX="305.0" layoutY="285.0" strokeType="OUTSIDE" strokeWidth="0.0" text="GST Rate" wrappingWidth="157.13671875">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </Text>
+        <Text layoutX="305.0" layoutY="340.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Quantity" wrappingWidth="157.13671875">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </Text>
+        <TextField fx:id="quantityTextField" layoutX="462.0" layoutY="320.0" prefHeight="25.0" prefWidth="282.0">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <Text layoutX="305.0" layoutY="172.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Size" wrappingWidth="157.13671875">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </Text>
+        <TextField fx:id="sizeTextField" layoutX="463.0" layoutY="155.0" prefHeight="25.0" prefWidth="282.0" promptText="Enter Size">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="addItemTextField" layoutX="462.0" layoutY="374.0" prefHeight="25.0" prefWidth="100.0" text="0">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+            <font>
+                <Font size="13.0" />
+            </font>
+        </TextField>
+        <Text layoutX="440.0" layoutY="393.0" strokeType="OUTSIDE" strokeWidth="0.0" text="+">
+            <font>
+                <Font size="18.0" />
+            </font>
+        </Text>
+        <TextField fx:id="subtractItemTextField" layoutX="644.0" layoutY="373.0" prefHeight="25.0" prefWidth="100.0" text="0">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+            <font>
+                <Font size="13.0" />
+            </font>
+        </TextField>
+        <Text layoutX="621.0" layoutY="393.0" strokeType="OUTSIDE" strokeWidth="0.0" text="-">
+            <font>
+                <Font size="24.0" />
+            </font>
+        </Text>
+        <Label fx:id="textLabel" layoutX="588.0" layoutY="435.0" prefHeight="17.0" prefWidth="840.0">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Label>
+        <ComboBox fx:id="gstComboBox" layoutX="463.0" layoutY="265.0" prefHeight="29.0" prefWidth="150.0">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </ComboBox>
+        <TextField fx:id="newGST" layoutX="700.0" layoutY="267.0" promptText="Enter new GST">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+    </children>
+</AnchorPane>
+

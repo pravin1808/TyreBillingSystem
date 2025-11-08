@@ -1,0 +1,6 @@
+.anchor-pane {
+    -fx-background-image: url("watermark.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-background-size: auto;  /* or cover for full fit */
+}

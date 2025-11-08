@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700" prefWidth="1280" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.tyrebilling.tyre_billing_system_m.ProductDetailsController">
+    <children>
+        <Button fx:id="Back" onAction="#switchToHelloNew" prefHeight="45.0" prefWidth="183.0" text="Home" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="30.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <effect>
+                <DropShadow />
+            </effect>
+        </Button>
+
+        <Button fx:id="buyerDetailsButton" alignment="CENTER" depthTest="ENABLE" onAction="#switchToBuyerDetails" prefHeight="45.0" prefWidth="183.0" text="Buyer Details" textFill="#453838" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="80.0">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+        </Button>
+
+        <Button fx:id="ProductDetailsButton" onAction="#switchToProductDetails" prefHeight="45.0" prefWidth="183.0" text="Inventory" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="130.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <Button fx:id="BillingButton" onAction="#switchToBilling" prefHeight="45.0" prefWidth="183.0" text="Billing Products" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="180.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <Button fx:id="DeleteProductButton" onAction="#switchToDeleteProduct" prefHeight="45.0" prefWidth="183.0" text="Delete Product" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="29.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+        <Button fx:id="UpdateProductButton" onAction="#switchToUpadteProduct" prefHeight="45.0" prefWidth="183.0" text="Update Product" AnchorPane.rightAnchor="223.0" AnchorPane.topAnchor="29.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+        <Button fx:id="newProductButton" onAction="#switchToNewProduct" prefHeight="45.0" prefWidth="183.0" text="New Product" AnchorPane.rightAnchor="416.0" AnchorPane.topAnchor="29.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <TextField fx:id="textField" layoutX="228.0" layoutY="54.0" prefHeight="25.0" prefWidth="260.0" promptText="Search Description of The Product">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="searchBySize" layoutX="522.0" layoutY="54.0" prefHeight="25.0" prefWidth="140.0" promptText="Search by Size">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </TextField>
+
+        <TableView fx:id="productTableView" prefHeight="432.0" prefWidth="1113.0"
+                   AnchorPane.leftAnchor="228.0"
+                   AnchorPane.rightAnchor="30.0"
+                   AnchorPane.topAnchor="124.0"
+                   AnchorPane.bottomAnchor="30.0">
+            <columns>
+                <TableColumn fx:id="descColumn" prefWidth="270.0" text="Description  of  Product" />
+                <TableColumn fx:id="size" prefWidth="123.0" text="Size" />
+                <TableColumn fx:id="HSNColumn" prefWidth="170.0" text="HSN / SAC" />
+                <TableColumn fx:id="GSTColumn" prefWidth="108.0" text="GST" />
+                <TableColumn fx:id="quantityColumn" prefWidth="158.0" text="Quantity Available" />
+            </columns>
+            <cursor>
+                <Cursor fx:constant="DEFAULT" />
+            </cursor>
+        </TableView>
+
+        <Label fx:id="textLabel" prefHeight="17.0" prefWidth="373.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="103.0">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>

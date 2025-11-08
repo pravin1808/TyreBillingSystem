@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700" prefWidth="1280" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.tyrebilling.tyre_billing_system_m.BuyerDetailsController">
+    <children>
+
+        <Button fx:id="Back" onAction="#switchToHelloNew" prefHeight="45.0" prefWidth="183.0" text="Home" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="30.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <effect>
+                <DropShadow />
+            </effect>
+        </Button>
+        <Button fx:id="buyerDetailsButton" alignment="CENTER" depthTest="ENABLE" onAction="#switchToBuyerDetails" prefHeight="45.0" prefWidth="183.0" text="Buyer Details" textFill="#453838" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="80.0">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+        </Button>
+        <Button fx:id="ProductDetailsButton" onAction="#switchToProductDetails" prefHeight="45.0" prefWidth="183.0" text="Inventory" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="130.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+        <Button fx:id="BillingButton" onAction="#switchToBilling2" prefHeight="45.0" prefWidth="183.0" text="Billing Products" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="180.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <Button fx:id="deleteBuyerButton" nodeOrientation="RIGHT_TO_LEFT" onAction="#switchToDeleteBuyer" prefHeight="45.0" prefWidth="183.0" text="Delete Buyer" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="29.0">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <effect>
+                <DropShadow />
+            </effect>
+            <font>
+                <Font size="17.0" />
+            </font>
+        </Button>
+        <Button fx:id="updateUserButton" alignment="CENTER" cacheHint="QUALITY" depthTest="ENABLE" onAction="#switchToUpdateBuyer" prefHeight="45.0" prefWidth="183.0" text="Update Buyer" textAlignment="CENTER" textFill="#221b1b" AnchorPane.rightAnchor="221.0" AnchorPane.topAnchor="29.0">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <font>
+                <Font name="Calibri Light" size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+        </Button>
+        <Button fx:id="newUserButton" alignment="CENTER" onAction="#switchToNewBuyer" prefHeight="45.0" prefWidth="183.0" styleClass="button" text="New Buyer" textFill="#221b1b" AnchorPane.rightAnchor="412.0" AnchorPane.topAnchor="29.0">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <font>
+                <Font name="Calibri Light" size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+        </Button>
+
+        <TableView fx:id="buyers" prefHeight="432.0" prefWidth="1113.0"
+                   AnchorPane.leftAnchor="228.0"
+                   AnchorPane.rightAnchor="30.0"
+                   AnchorPane.topAnchor="124.0"
+                   AnchorPane.bottomAnchor="120.0">
+            <columns>
+                <TableColumn fx:id="buyerName" prefWidth="200.0" text="Buyer Name" />
+                <TableColumn fx:id="mobileNumber" minWidth="0.0" prefWidth="151.0" text="Mobile Number" />
+                <TableColumn fx:id="address" prefWidth="333.0" text="Address" />
+                <TableColumn fx:id="gstin" prefWidth="204.0" text="GSTIN/UIN Number" />
+                <TableColumn fx:id="stateName" prefWidth="140.0" text="State Name" />
+                <TableColumn fx:id="code" prefWidth="61.0" text="Code" />
+            </columns>
+            <cursor>
+                <Cursor fx:constant="DEFAULT" />
+            </cursor>
+        </TableView>
+
+        <TextField fx:id="filterByShop" layoutX="228.0" layoutY="54.0" prefHeight="29.0" prefWidth="218.0" promptText="Search Buyer Name">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="filterByNumber" layoutX="478.0" layoutY="54.0" prefHeight="25.0" prefWidth="180.0" promptText="Search Mobile Number">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </TextField>
+
+        <Button fx:id="billingButton" onAction="#switchToBilling" prefHeight="45.0" prefWidth="266.0" text="Select Buyer For Billing" AnchorPane.bottomAnchor="30.0" AnchorPane.rightAnchor="30.0">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <font>
+                <Font size="17.0" />
+            </font>
+        </Button>
+        <Label fx:id="showText" prefHeight="17.0" prefWidth="375.0" AnchorPane.bottomAnchor="85.0" AnchorPane.rightAnchor="30.0">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Label>
+        <Label fx:id="billText" prefHeight="17.0" prefWidth="362.0" AnchorPane.bottomAnchor="10.0" AnchorPane.rightAnchor="30.0" />
+
+    </children>
+</AnchorPane>

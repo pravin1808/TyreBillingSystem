@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.effect.*?>
+<?import java.lang.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.effect.DropShadow?>
+
+<AnchorPane prefHeight="700" prefWidth="1280" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.tyrebilling.tyre_billing_system_m.BillingProductsController">
+    <children>
+
+        <Button fx:id="Back" onAction="#switchToHelloNew" prefHeight="45.0" prefWidth="183.0" style="-fx-background-color: black; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 20 10 20; -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 4, 0.0 , 0 , 1 );" text="Home" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="30.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <effect>
+                <DropShadow />
+            </effect>
+        </Button>
+        <Button fx:id="buyerDetailsButton" alignment="CENTER" depthTest="ENABLE" onAction="#switchToBuyerDetails" prefHeight="45.0" prefWidth="183.0" style="-fx-background-color: black; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 20 10 20; -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 4, 0.0 , 0 , 1 );" text="Buyer Details" textFill="#453838" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="80.0">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+        </Button>
+        <Button fx:id="ProductDetailsButton" onAction="#switchToProductDetails" prefHeight="45.0" prefWidth="183.0" style="-fx-background-color: black; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 20 10 20; -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 4, 0.0 , 0 , 1 );" text="Inventory" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="130.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+        <Button fx:id="BillingButton" prefHeight="45.0" prefWidth="183.0" style="-fx-background-color: black; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 20 10 20; -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 4, 0.0 , 0 , 1 );" text="Billing Products" AnchorPane.leftAnchor="30.0" AnchorPane.topAnchor="180.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <effect>
+                <DropShadow />
+            </effect>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <TextField fx:id="buyerNameField" layoutX="250.0" layoutY="103.0" prefHeight="25.0" prefWidth="238.0" promptText="Buyer Name">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="mobileNumberField" layoutX="488.0" layoutY="103.0" prefHeight="25.0" prefWidth="127.0" promptText="Mobile Number">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="addressField" layoutX="615.0" layoutY="103.0" prefHeight="25.0" prefWidth="170.0" promptText="Address">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="gstinField" layoutX="785.0" layoutY="103.0" promptText="GSTIN">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="stateNameField" layoutX="934.0" layoutY="103.0" promptText="State Name">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="codeField" layoutY="103.0" promptText="code" AnchorPane.rightAnchor="30.0">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+
+        <Label fx:id="textLabel" layoutX="731.0" layoutY="54.0" prefHeight="17.0" prefWidth="318.0" />
+
+        <TableView fx:id="billTable" layoutX="254.0" layoutY="350.0" prefHeight="247.0" prefWidth="1074.0"
+                   AnchorPane.leftAnchor="250.0"
+                   AnchorPane.rightAnchor="30.0"
+                   AnchorPane.topAnchor="350.0"
+                   AnchorPane.bottomAnchor="100.0">
+            <columns>
+                <TableColumn fx:id="srNumber" prefWidth="50" text="SR. No." />
+                <TableColumn fx:id="descColumn" prefWidth="275.0" text="Description Of Product" />
+                <TableColumn fx:id="sizeColumn" prefWidth="100.0" text="Size" />
+                <TableColumn fx:id="hsnColumn" prefWidth="115.0" text="HSN / SAC Number" />
+                <TableColumn fx:id="gstColumn" prefWidth="53.0" text="GST" />
+                <TableColumn fx:id="rateColumn" text="Rate" />
+                <TableColumn fx:id="rate_gstColumn" prefWidth="108.0" text="Rate(incl of GST)" />
+                <TableColumn fx:id="quantityColumn" prefWidth="68.0" text="Quantity" />
+                <TableColumn fx:id="amountColumn" prefWidth="80.0" text="Amount" />
+                <TableColumn fx:id="updateColumn" prefWidth="100.0" text="Update" />
+            </columns>
+        </TableView>
+
+        <TextField fx:id="descField" editable="false" layoutX="250.0" layoutY="219.0" prefHeight="25.0" prefWidth="215.0" promptText="Description">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="sizeField" editable="false" layoutX="466.0" layoutY="219.0" prefHeight="25.0" prefWidth="127.0" promptText="Size">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="hsnField" editable="false" layoutX="593.0" layoutY="219.0" promptText="HSN Number">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="gstField" editable="false" layoutX="742.0" layoutY="219.0" prefHeight="25.0" prefWidth="89.0" promptText="GST">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="rate_gst_Field" layoutX="831.0" layoutY="219.0" promptText="Rate">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="quantityField" layoutX="980.0" layoutY="219.0" promptText="Quantity">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+
+        <Button alignment="CENTER" onAction="#addNewBuyer" prefHeight="45.0" prefWidth="183.0" style="-fx-background-color: black; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 20 10 20; -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 4, 0.0 , 0 , 1 );" styleClass="button" text="New Buyer" textFill="#221b1b" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="18.0">
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+            <font>
+                <Font name="Calibri Light" size="17.0" />
+            </font>
+        </Button>
+        <Button onAction="#refreshPage" prefHeight="45.0" prefWidth="183.0" style="-fx-background-color: black; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 20 10 20; -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 4, 0.0 , 0 , 1 );" text="Refresh" AnchorPane.rightAnchor="223.0" AnchorPane.topAnchor="18.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <Button fx:id="addProductForBill" mnemonicParsing="false" onAction="#addProductForBilling" prefHeight="45.0" prefWidth="183.0" style="-fx-background-color: black; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 20 10 20; -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 4, 0.0 , 0 , 1 );" text="Add Product" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="292.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <TextField fx:id="quantityAvailableField" editable="false" promptText="Quantity Available" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="219.0">
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <Text nodeOrientation="LEFT_TO_RIGHT" strokeType="OUTSIDE" strokeWidth="0.0" text="Quantity Available" wrappingWidth="149.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="204.0">
+            <font>
+                <Font size="14.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </Text>
+
+        <Label fx:id="textLabel1" layoutX="1063.0" layoutY="262.0" prefHeight="17.0" prefWidth="265.0" />
+        <Button layoutX="604.0" layoutY="153.0" mnemonicParsing="false" onAction="#addExternalProduct" prefHeight="45.0" prefWidth="226.0" style="-fx-background-color: black; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 20 10 20; -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 4, 0.0 , 0 , 1 );" text="Add External Product">
+            <font>
+                <Font size="17.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="HAND" />
+            </cursor>
+        </Button>
+
+        <Label fx:id="totalBillLabel" contentDisplay="RIGHT" prefHeight="17.0" prefWidth="98.0" AnchorPane.bottomAnchor="45.0" AnchorPane.rightAnchor="300.0">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Label>
+        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Total Amount" wrappingWidth="89.0" AnchorPane.bottomAnchor="45.0" AnchorPane.rightAnchor="400">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Text>
+        <Button fx:id="printButton" mnemonicParsing="false" onAction="#printTotalBill" prefHeight="45.0" prefWidth="140.0" style="-fx-background-color: black; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16px; -fx-background-radius: 12; -fx-padding: 10 20 10 20; -fx-effect: dropshadow( gaussian , rgba(0,0,0,0.75) , 4, 0.0 , 0 , 1 );" text="Print" AnchorPane.bottomAnchor="30.0" AnchorPane.rightAnchor="30.0">
+            <font>
+                <Font size="17.0" />
+            </font>
+        </Button>
+        <ComboBox fx:id="paymentMethodCombo" prefWidth="150.0" promptText="Payment Method" AnchorPane.bottomAnchor="45.0" AnchorPane.rightAnchor="600.0" />
+
+        <TextField fx:id="searchBuyer" layoutX="250.0" layoutY="40.0" prefHeight="29.0" prefWidth="183.0" promptText="Search Buyer">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+        <TextField fx:id="searchProduct" layoutX="254.0" layoutY="163.0" prefHeight="25.0" prefWidth="183.0" promptText="Search Product">
+            <font>
+                <Font size="13.0" />
+            </font>
+            <cursor>
+                <Cursor fx:constant="TEXT" />
+            </cursor>
+        </TextField>
+
+    </children>
+</AnchorPane>

@@ -1,0 +1,35 @@
+.my-alert {
+    -fx-background-color: linear-gradient(to bottom right, #2c3e50, #4ca1af);
+    -fx-text-fill: white;
+    -fx-font-family: "Segue UI", Tahoma, Geneva, Verdana, sans-serif;
+    -fx-font-size: 14px;
+    -fx-padding: 20px;
+}
+
+.my-alert .header-panel {
+    -fx-background-color: transparent;
+}
+
+.my-alert .content {
+    -fx-text-fill: #ecf0f1;
+    -fx-font-weight: bold;
+}
+
+.my-alert .button {
+    -fx-background-color: #1abc9c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 20 8 20;
+    -fx-cursor: hand;
+    -fx-effect: drop shadow( gaussian , rgba(26, 188, 156, 0.6), 8, 0, 0, 2);
+    -fx-transition: background-color 0.3s ease;
+}
+
+.my-alert .button:hover {
+    -fx-background-color: #16a085;
+}
+
+.my-alert .button:pressed {
+    -fx-background-color: #138d75;
+}

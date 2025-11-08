@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="700" prefWidth="1280" styleClass="anchor-pane" stylesheets="@background.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.tyrebilling.tyre_billing_system_m.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <Button fx:id="Back" onAction="#switchToHelloNew" prefHeight="45.0" prefWidth="183.0" text="Home" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="10.0">
+        <font>
+            <Font size="17.0" />
+        </font>
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+        <effect>
+            <DropShadow />
+        </effect>
+    </Button>
+    <Button fx:id="buyerDetailsButton" alignment="CENTER" depthTest="ENABLE" onAction="#switchToBuyerDetails" prefHeight="45.0" prefWidth="183.0" text="Buyer Details" textFill="#453838" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="60.0">
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+        <font>
+            <Font size="17.0" />
+        </font>
+        <effect>
+            <DropShadow />
+        </effect>
+    </Button>
+    <Button fx:id="ProductDetailsButton" onAction="#switchToProductDetails" prefHeight="45.0" prefWidth="183.0" text="Inventory" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="110.0">
+        <font>
+            <Font size="17.0" />
+        </font>
+        <effect>
+            <DropShadow />
+        </effect>
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+    </Button>
+    <Button fx:id="BillingButton" onAction="#switchToBilling" prefHeight="45.0" prefWidth="183.0" text="Billing Products" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="160.0">
+        <font>
+            <Font size="17.0" />
+        </font>
+        <effect>
+            <DropShadow />
+        </effect>
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+    </Button>
+
+    <TextField fx:id="invoiceField" prefHeight="25.0" prefWidth="150" promptText="Enter Invoice Number" AnchorPane.rightAnchor="35.0" AnchorPane.topAnchor="50.0">
+        <font>
+            <Font size="13.0" />
+        </font>
+        <cursor>
+            <Cursor fx:constant="TEXT" />
+        </cursor>
+    </TextField>
+    <Button fx:id="invoiceUpdateButton" onAction="#updateInvoiceNumber" prefHeight="38.0" prefWidth="200.0" text="Update Invoice" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="91.0">
+        <font>
+            <Font size="17.0" />
+        </font>
+        <effect>
+            <DropShadow />
+        </effect>
+        <cursor>
+            <Cursor fx:constant="HAND" />
+        </cursor>
+    </Button>
+</AnchorPane>

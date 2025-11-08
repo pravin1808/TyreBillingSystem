@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700" prefWidth="1370" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.tyrebilling.tyre_billing_system_m.UpdateBuyerController">
+    <Button fx:id="Back" layoutX="10" layoutY="10" onAction="#switchToHelloNew" prefHeight="45.0" prefWidth="183.0"
+            text="Home" AnchorPane.leftAnchor="30" AnchorPane.topAnchor="30">
+        <font>
+            <Font size="17.0"/>
+        </font>
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <effect>
+            <DropShadow/>
+        </effect>
+    </Button>
+
+    <Button fx:id="buyerDetailsButton" alignment="CENTER" depthTest="ENABLE" layoutX="31.0" layoutY="132.0"
+            onAction="#switchToBuyerDetails" prefHeight="45.0" prefWidth="183.0" text="Buyer Details" textFill="#453838"
+            AnchorPane.leftAnchor="30" AnchorPane.topAnchor="80">
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <font>
+            <Font size="17.0"/>
+        </font>
+        <effect>
+            <DropShadow/>
+        </effect>
+    </Button>
+
+    <Button fx:id="ProductDetailsButton" layoutX="34.0" layoutY="446.0" onAction="#switchToProductDetails"
+            prefHeight="45.0" prefWidth="183.0" text="Inventory" AnchorPane.leftAnchor="30"
+            AnchorPane.topAnchor="130">
+        <font>
+            <Font size="17.0"/>
+        </font>
+        <effect>
+            <DropShadow/>
+        </effect>
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+    </Button>
+
+    <Button fx:id="BillingButton" layoutX="34.0" layoutY="446.0" onAction="#switchToBilling" prefHeight="45.0"
+            prefWidth="183.0" text="Billing Products" AnchorPane.leftAnchor="30" AnchorPane.topAnchor="180">
+        <font>
+            <Font size="17.0"/>
+        </font>
+        <effect>
+            <DropShadow/>
+        </effect>
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+    </Button>
+
+    <Text layoutX="380.0" layoutY="144.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Buyer Name "
+          wrappingWidth="117.13671875">
+        <font>
+            <Font size="13.0"/>
+        </font>
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </Text>
+    <TextField fx:id="buyerName" layoutX="498.0" layoutY="124.0" prefHeight="25.0" prefWidth="400"
+               promptText="Enter Owner Name">
+        <font>
+            <Font size="13.0"/>
+        </font>
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </TextField>
+    <Text layoutX="380.0" layoutY="267.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Address "
+          wrappingWidth="117.13671875">
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+        <font>
+            <Font size="13.0"/>
+        </font>
+    </Text>
+    <TextField fx:id="address" alignment="TOP_LEFT" layoutX="498.0" layoutY="253.0" prefHeight="68.0" prefWidth="400"
+               promptText="Enter Address">
+        <font>
+            <Font size="13.0"/>
+        </font>
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </TextField>
+    <Text layoutX="381.0" layoutY="365.0" strokeType="OUTSIDE" strokeWidth="0.0" text="GSTIN/UIN "
+          wrappingWidth="117.13671875">
+        <font>
+            <Font size="13.0"/>
+        </font>
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </Text>
+    <TextField fx:id="gstUinNumber" layoutX="499.0" layoutY="348.0" prefHeight="25.0" prefWidth="326.0"
+               promptText="Enter GSTIN/UIN Number">
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </TextField>
+    <Text layoutX="380.0" layoutY="416.0" strokeType="OUTSIDE" strokeWidth="0.0" text="State Name "
+          wrappingWidth="117.13671875">
+        <font>
+            <Font size="13.0"/>
+        </font>
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </Text>
+    <TextField fx:id="stateName" layoutX="498.0" layoutY="398.0" prefHeight="25.0" prefWidth="326.0"
+               promptText="Enter State Name">
+        <font>
+            <Font size="13.0"/>
+        </font>
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </TextField>
+    <Text layoutX="380.0" layoutY="476.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Code "
+          wrappingWidth="117.13671875">
+        <font>
+            <Font size="13.0"/>
+        </font>
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </Text>
+    <TextField fx:id="code" layoutX="498.0" layoutY="457.0" prefHeight="25.0" prefWidth="326.0" promptText="Enter Code">
+        <font>
+            <Font size="13.0"/>
+        </font>
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </TextField>
+    <Button fx:id="updateBuyer" layoutX="499.0" layoutY="513.0" onAction="#updateBuyerData" prefHeight="30"
+            text="Submit">
+        <cursor>
+            <Cursor fx:constant="HAND"/>
+        </cursor>
+        <effect>
+            <Lighting>
+                <bumpInput>
+                    <Shadow/>
+                </bumpInput>
+                <light>
+                    <Light.Distant/>
+                </light>
+            </Lighting>
+        </effect>
+    </Button>
+    <Text layoutX="380.0" layoutY="207.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Mobile Number"
+          wrappingWidth="117.13671875">
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </Text>
+    <TextField fx:id="mobileNumber" layoutX="497.0" layoutY="198.0" prefHeight="25.0" prefWidth="326.0"
+               promptText="Enter Mobile Number">
+        <cursor>
+            <Cursor fx:constant="TEXT"/>
+        </cursor>
+    </TextField>
+    <Label fx:id="storeText" layoutX="692.0" layoutY="520.0" prefHeight="17.0" prefWidth="484.0">
+        <font>
+            <Font size="13.0"/>
+        </font>
+    </Label>
+</AnchorPane>
+
